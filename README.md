@@ -123,6 +123,10 @@ This is a demo, not production security infrastructure: one shared API key, unau
 in-memory rate limits and metrics, and no TLS. In demo mode the dashboard page receives the API key so the browser
 can call write endpoints. See [`docs/TECHNICAL_IMPLEMENTATION.md`](docs/TECHNICAL_IMPLEMENTATION.md#18-security-model).
 
+## Built by
+
+[Hadi Afyouni](https://github.com/hadialafyouni) and [Fuad Akeela](https://github.com/ThouTarnished).
+
 ## Credits
 
 [anime.js](https://animejs.com) v4 (MIT) for motion · [Natural Earth](https://www.naturalearthdata.com) land data
